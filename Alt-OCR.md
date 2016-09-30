@@ -1,0 +1,1 @@
+Capturing OCR a different way.
