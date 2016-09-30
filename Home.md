@@ -1,1 +1,1 @@
-Welcome to the pyceratOpsRecs wiki!
+Welcome to the pyceratOpsRecs wiki (:crocodile:)!
